@@ -6,15 +6,17 @@ See [AGENTS.md](./AGENTS.md) for the master product specification and [`docs/`](
 
 ## Status
 
-MVP, built in vertical slices:
+MVP, built in vertical slices — all complete:
 
 1. ✅ Project foundation (composition root, in-memory store, audit recorder)
-2. ⬜ Core domain schema
-3. ⬜ Process graph validation
-4. ⬜ Draft/publish lifecycle (immutable published versions)
-5. ⬜ Workflow runtime
-6. ⬜ AI Agent Action runtime (mock provider)
-7. ⬜ Seeded demo: `Start → Intake Form → AI Review → Manager Approval → Notification → End`
+2. ✅ Core domain schema (entities, RBAC roles, workspace bootstrap)
+3. ✅ Process graph validation (§8.2 publish invariants)
+4. ✅ Draft/publish lifecycle (immutable, hash-stamped published versions)
+5. ✅ Workflow runtime (deterministic single-token engine, pause/resume, conditions)
+6. ✅ AI Agent Action runtime (mock provider, schema validation, tool allowlist, injection-resistant)
+7. ✅ Seeded demo: `Start → Intake Form → AI Review → Manager Approval → Notification → End`
+
+Run `npm run seed` to watch the demo publish and execute end-to-end with a full audit timeline. `npm test` runs 63 tests across all slices.
 
 ## Stack
 

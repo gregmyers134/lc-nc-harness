@@ -1,0 +1,29 @@
+{
+  "name": "bpm-ai-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Low-code/no-code BPM platform where AI agents are governed workflow actions.",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "dev": "node --experimental-transform-types --watch src/index.ts",
+    "start": "node --experimental-transform-types src/index.ts",
+    "seed": "node --experimental-transform-types src/seed.ts",
+    "test": "node --experimental-transform-types --test --test-reporter=spec 'src/**/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.19.21",
+    "eslint": "^9.17.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  }
+}
